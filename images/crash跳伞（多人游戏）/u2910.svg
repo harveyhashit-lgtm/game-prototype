@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="97px" height="84px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="0" y1="42" x2="96.99999999999999" y2="42" id="LinearGradient646">
+      <stop id="Stop647" stop-color="#d4fc79" offset="0" />
+      <stop id="Stop648" stop-color="#96e6a1" offset="1" />
+    </linearGradient>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="Clip649">
+      <path d="M 0 74  L 0 10  C 0 4.399999999999999  4.3999999999999995 0  10 0  L 87 0  C 92.60000000000001 0  97 4.399999999999999  97 10  L 97 74  C 97 79.6  92.60000000000001 84  87 84  L 10 84  C 4.3999999999999995 84  0 79.6  0 74  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -979 -596 )">
+    <path d="M 0 74  L 0 10  C 0 4.399999999999999  4.3999999999999995 0  10 0  L 87 0  C 92.60000000000001 0  97 4.399999999999999  97 10  L 97 74  C 97 79.6  92.60000000000001 84  87 84  L 10 84  C 4.3999999999999995 84  0 79.6  0 74  Z " fill-rule="nonzero" fill="url(#LinearGradient646)" stroke="none" transform="matrix(1 0 0 1 979 596 )" class="fill" />
+    <path d="M 0 74  L 0 10  C 0 4.399999999999999  4.3999999999999995 0  10 0  L 87 0  C 92.60000000000001 0  97 4.399999999999999  97 10  L 97 74  C 97 79.6  92.60000000000001 84  87 84  L 10 84  C 4.3999999999999995 84  0 79.6  0 74  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 979 596 )" class="stroke" mask="url(#Clip649)" />
+  </g>
+</svg>
